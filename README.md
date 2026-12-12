@@ -1,42 +1,134 @@
-# Nassau Candy Distributor – Product Profitability Analysis
+# 🍫 Nassau Candy Distributor
+## Product Line Profitability & Margin Performance Analysis
 
-## Project Overview
+<p align="center">
 
-This project focuses on analyzing product profitability and gross margin performance for Nassau Candy Distributor.
+**Turning Sales Data into Profitable Business Decisions**
 
-The objective is to identify high-profit products, evaluate products with high sales but low margins, compare division-wise profitability, and detect potential margin risks.
+A Python-powered business analytics project that evaluates product profitability, gross margin performance, division contributions, and cost-related risks through an interactive Streamlit dashboard.
 
-An interactive dashboard was developed using Python, Streamlit, and Plotly to present business insights.
+</p>
 
-## Project Objectives
+<p align="center">
 
-- Identify the highest gross-profit products.
-- Analyze high-sales and low-margin products.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Interactive%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+</p>
+
+---
+
+## 📌 1. Project Overview
+
+This project analyzes the financial performance of Nassau Candy Distributor to understand how individual products and business divisions contribute to overall profitability.
+
+The analysis focuses on identifying high-profit products, detecting high-sales but low-margin products, evaluating division-wise performance, and uncovering potential cost risks.
+
+Using Python-based data analytics and an interactive dashboard, raw business data is transformed into meaningful insights that can support data-driven decision-making.
+
+## 🎯 2. Project Objectives
+
+- Identify products generating the highest gross profit.
+- Evaluate high-revenue products with comparatively low margins.
 - Compare profitability across business divisions.
-- Perform Pareto analysis.
-- Identify products with high cost percentages.
-- Develop an interactive profitability dashboard.
+- Perform Pareto analysis to understand profit concentration.
+- Detect products with unusually high cost percentages.
+- Build an interactive dashboard for business performance monitoring.
 
-## Dataset Information
+## 📂 3. Dataset Information
 
-- Dataset: Nassau Candy Distributor.csv
-- Original Records: 10,194
-- Original Columns: 18
-- Cleaned Records: 10,194
-- Cleaned Columns: 21
+| Attribute | Details |
+|---|---|
+| Dataset | Nassau Candy Distributor.csv |
+| Original records | 10,194 |
+| Original columns | 18 |
+| Cleaned records | 10,194 |
+| Cleaned columns | 21 |
+| Data type | Sales and profitability data |
 
-## Technologies Used
+The dataset includes information about orders, products, divisions, sales, units, costs, and gross profit.
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Plotly
-- Streamlit
-- Visual Studio Code
+## 🛠️ 4. Technologies & Tools
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Core programming and analysis |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical calculations |
+| Matplotlib | Statistical visualizations |
+| Seaborn | Exploratory data visualization |
+| Plotly | Interactive charts |
+| Streamlit | Interactive dashboard |
+| VS Code | Development environment |
+
+## 📊 5. Key Business Performance
+
+The analysis produced the following overall financial results:
+
+| Business KPI | Result |
+|---|---:|
+| 💰 Total Sales | **$141,783.63** |
+| 📦 Total Cost | **$48,340.83** |
+| 📈 Gross Profit | **$93,442.80** |
+| 🎯 Overall Gross Margin | **65.91%** |
+| 🏆 Top 5 Profit Contribution | **95.06%** |
+
+These metrics provide an overview of the company's sales performance and gross profitability.
+
+## 🔍 6. Major Business Findings
+
+### 🏆 Product Profitability
+
+- Scrumdiddlyumptious generated the highest gross profit.
+- The top five products contributed 95.06% of total gross profit.
+- Profitability is concentrated among a relatively small group of products.
+
+### 🏢 Division Performance
+
+- The Chocolate division contributed 95.06% of total gross profit.
+- The Other division recorded a gross margin of 44.84%.
+- The Sugar division contributed a comparatively small share of total profit.
+
+### ⚠️ Margin Risk Analysis
+
+- Kazookles recorded the lowest gross margin at **7.69%**.
+- The Other division had the highest cost percentage at **55.16%**.
+- High-cost products require additional pricing and cost-structure evaluation.
+
+## 📈 7. Analytical Methodology
+
+The project follows a structured data analytics workflow:
+
+1. **Dataset Understanding:** Examined the dataset structure, columns, and data types.
+2. **Data Cleaning:** Checked missing values, duplicate records, and invalid financial values.
+3. **Feature Engineering:** Calculated gross margin, shipping duration, and profit differences.
+4. **Exploratory Data Analysis:** Investigated sales, costs, profit, and division performance.
+5. **Product Profitability:** Compared product-level sales, gross profit, and margins.
+6. **Pareto Analysis:** Measured how much total profit was generated by leading products.
+7. **Cost Diagnostics:** Identified products with high cost percentages and low margins.
+8. **Dashboard Development:** Presented findings through interactive visualizations.
+
+## 🖥️ 8. Interactive Dashboard
+
+The Streamlit dashboard provides a consolidated view of business profitability.
+
+### Dashboard Features
+
+- 📌 Sales, cost, profit, and gross-margin KPIs.
+- 🏢 Division-wise filtering.
+- 🔎 Product search functionality.
+- 🏆 Product profitability ranking.
+- 📊 Sales versus gross-profit comparison.
+- 📈 Pareto analysis and cumulative profit contribution.
+- 📅 Monthly sales and profit trends.
+- 💵 Cost per unit and profit per unit analysis.
+- ⚠️ Low-margin product identification.
+- 🏭 Factory-wise profitability analysis.
+- 📥 CSV export functionality.
+
+## 📁 9. Project Structure
 
 ```text
 Nassau-Candy-Analysis/
@@ -55,100 +147,126 @@ Nassau-Candy-Analysis/
 │
 ├── reports/
 │   ├── Executive_Summary.docx
-│   └── Nassau_Candy_Profitability_Analysis_Report.docx
+│   ├── Nassau_Candy_Profitability_Analysis_Report.docx
+│   └── Analysis CSV files
 │
 ├── visuals/
+│   ├── division_profit.png
+│   ├── monthly_sales.png
+│   └── top_products_profit.png
 │
 ├── dashboard/
 │   └── app.py
 │
-└── README.md
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
-## Key Business Results
+## ⚙️ 10. Installation & Execution
 
-| Metric | Result |
-|---|---:|
-| Total Sales | $141,783.63 |
-| Total Cost | $48,340.83 |
-| Gross Profit | $93,442.80 |
-| Gross Margin | 65.91% |
-| Top 5 Product Profit Contribution | 95.06% |
+### Prerequisites
 
-## Major Findings
+- Python 3.x
+- Git
+- Visual Studio Code (recommended)
 
-1. Scrumdiddlyumptious generated the highest gross profit.
-2. The Chocolate division contributed 95.06% of total gross profit.
-3. The top five products generated 95.06% of total gross profit.
-4. Kazookles had the lowest gross margin at 7.69%.
-5. The Other division had the highest cost percentage at 55.16%.
-
-## Dashboard Features
-
-- Sales, cost, profit, and margin KPIs.
-- Division-wise filtering.
-- Product search.
-- Product profitability analysis.
-- Sales versus profit comparison.
-- Pareto analysis.
-- Monthly sales and profit trends.
-- Cost per unit and profit per unit analysis.
-- Margin risk identification.
-- Factory-wise profitability analysis.
-- CSV export functionality.
-
-## Installation and Execution
-
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/pranayaitopfw/nassau-candy-profitability-analysis
-cd Nassau-Candy-Analysis
+git clone https://github.com/pranayaitopfw/nassau-candy-profitability-analysis.git
 ```
 
-### 2. Install Dependencies
+### Step 2: Open the Project Folder
 
 ```bash
-python -m pip install pandas numpy matplotlib seaborn plotly streamlit
+cd nassau-candy-profitability-analysis
 ```
 
-### 3. Run the Dashboard
+### Step 3: Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 4: Add the Dataset
+
+Place the cleaned dataset inside the `data/` directory:
+
+```text
+data/cleaned_nassau_candy.csv
+```
+
+**Note:** Dataset CSV files are excluded from the public GitHub repository. You must have the cleaned dataset locally before running the dashboard.
+
+### Step 5: Launch the Dashboard
 
 ```bash
 python -m streamlit run dashboard/app.py
 ```
 
-### 4. Open the Dashboard
-
-Open the local URL displayed in your terminal, usually:
+### Step 6: Open in Your Browser
 
 ```text
 http://localhost:8501
 ```
 
-## Business Recommendations
+## 💡 11. Business Recommendations
 
-- Investigate the cost structure of Kazookles.
-- Protect the profitability of top-performing products.
-- Monitor division-wise gross margins.
-- Review pricing and purchasing costs.
-- Reduce excessive dependence on a small group of products.
+Based on the analytical findings:
 
-## Project Limitations
+- Review the cost structure and pricing strategy of Kazookles.
+- Protect the margins of leading profit-generating products.
+- Monitor division-wise profitability regularly.
+- Investigate products with disproportionately high costs.
+- Reduce excessive dependence on a small number of profitable products.
+- Use interactive dashboard insights to support business planning.
 
-- Analysis is based on the available dataset.
-- Gross profit does not include all operating expenses.
+## ⚠️ 12. Project Limitations
+
+- The analysis is limited to the available dataset.
+- Gross profit does not account for all operating expenses.
 - Shipping dates contain unusually long durations and require source verification.
-- Factory assignments are based on the project brief, not original dataset fields.
+- Factory assignments are based on the supplied project brief, not original dataset fields.
+- Profitability findings should not be interpreted as a complete measure of net business performance.
 
-## Conclusion
+## 🎓 13. Learning Outcomes
 
-This project demonstrates how Python-based data analytics can convert raw sales data into meaningful business insights.
+Through this project, I gained practical experience in:
 
-The analysis supports better product profitability evaluation, cost monitoring, and data-driven decision-making.
+- Data cleaning and preprocessing.
+- Exploratory data analysis.
+- Python-based financial calculations.
+- Product and division profitability analysis.
+- Pareto analysis and business interpretation.
+- Interactive dashboard development.
+- Translating analytical findings into business recommendations.
+
+## 🏁 14. Conclusion
+
+The Nassau Candy Distributor Profitability Analysis demonstrates how Python and business intelligence techniques can transform raw sales data into actionable business insights.
+
+By evaluating product-level profitability, division performance, gross margins, and cost risks, the project provides a structured approach to understanding business performance.
+
+The interactive Streamlit dashboard brings these insights together in a practical and accessible format.
 
 ---
 
-**Project:** Product Line Profitability & Margin Performance Analysis  
-**Organization:** Nassau Candy Distributor  
-**Tools:** Python, Pandas, Plotly, Streamlit
+## 👨‍💻 Project Information
+
+| Detail | Information |
+|---|---|
+| Project | Product Line Profitability & Margin Performance Analysis |
+| Organization | Nassau Candy Distributor |
+| Internship | Unified Mentor – Data Analyst Internship |
+| Developer | Pranay Dorate |
+| Primary Tools | Python, Pandas, Plotly, Streamlit |
+| GitHub Repository | [View Project on GitHub](https://github.com/pranayaitopfw/nassau-candy-profitability-analysis) |
+
+<p align="center">
+
+**⭐ If you find this project useful, consider starring the repository!**
+
+*Turning Data into Decisions.*
+
+</p>
